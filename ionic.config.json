@@ -1,0 +1,7 @@
+{
+  "name": "TempHumMonitorApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
