@@ -1,6 +1,6 @@
-# AmbientSense 🌡️💧
+# TempHum Monitor 🌡️💧
 
-**AmbientSense** es un ecosistema de monitoreo ambiental integral que combina **Internet de las Cosas (IoT)** con una aplicación móvil de alto rendimiento. Diseñada para un entorno de desarrollo moderno en 2026, esta solución permite capturar, visualizar y analizar datos de temperatura y humedad de manera local y eficiente.
+**TempHum Monitor** es un ecosistema de monitoreo ambiental integral que combina **Internet de las Cosas (IoT)** con una aplicación móvil de alto rendimiento. Diseñada para un entorno de desarrollo moderno en 2026, esta solución permite capturar, visualizar y analizar datos de temperatura y humedad de manera local y eficiente.
 
 ---
 
@@ -34,5 +34,5 @@
 Clona este repositorio y accede al directorio del proyecto:
 
 ```bash
-git clone [https://github.com/TU_USUARIO/AmbientSense.git](https://github.com/TU_USUARIO/AmbientSense.git)
-cd AmbientSense
+git clone https://github.com/Miriam-Paulino/TempHumMonitorApp.git
+cd TempHumMonitorApp
