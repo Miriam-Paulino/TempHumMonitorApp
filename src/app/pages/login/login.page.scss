@@ -1,0 +1,147 @@
+// --- PALETA AZUL MINIMALISTA ---
+
+ion-content {
+  --background: #f9fafb; // Gris muy claro
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.topbar {
+  background: #ffffff;
+  color: #3880ff; 
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  ion-title { font-weight: bold; letter-spacing: 1px; }
+}
+
+.form-container {
+  background: #ffffff !important;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); // Sombra elegante y ligera
+  margin: 20px auto;
+  max-width: 500px;
+  padding: 10px;
+  animation: fadeCard 0.5s ease;
+  border: 1px solid #f3f4f6;
+
+  ion-list {
+    background: transparent !important;
+    padding: 0;
+  }
+}
+
+.controles {
+  text-align: center;
+  padding: 10px;
+  h2 { color: #1f2937 !important; font-weight: bold; } 
+}
+
+.btn-principal {
+  --background: #3880ff; 
+  --color: white;
+  --border-radius: 10px;
+  transition: 0.3s;
+  font-weight: bold;
+  margin-top: 15px;
+  
+  &:hover {
+    animation: pulse-azul 1s;
+    --background: #3171e0; 
+  }
+}
+
+// Panel rediseñado para light theme
+#panel {
+  background: #ffffff; 
+  padding: 20px;
+  border-radius: 20px;
+  color: #1f2937;
+  max-width: 500px;
+  margin: 20px auto;
+  border-left: 5px solid #3880ff; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border-top: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+
+  .total { color: #3880ff; margin-top: 0; font-size: 1.2rem; font-weight: bold; }
+  p { 
+    font-size: 14px; 
+    color: #4b5563; 
+    margin: 10px 0; 
+    border-bottom: 1px solid #f3f4f6; 
+    padding-bottom: 5px; 
+  }
+}
+
+// Inputs limpios
+.input-item {
+  --background: #ffffff !important; 
+  --color: #1f2937 !important;
+  border: 1px solid #e5e7eb; 
+  border-radius: 10px;
+  margin-bottom: 12px;
+  padding: 7px;
+  
+  ion-input {
+    color: #1f2937; 
+    --placeholder-color: #9ca3af;
+    --background: transparent !important;
+  }
+
+  ion-icon[slot="start"] {
+    color: #3880ff !important; 
+    margin-right: 12px;
+    margin-left: 8px;
+    font-size: 20px;
+  }
+}
+
+.checkbox-item {
+  --background: transparent !important;
+  color: #4b5563 !important; 
+  margin-top: 10px;
+  
+  ion-checkbox {
+    --checkbox-background-checked: #3880ff;
+    --border-color: #d1d5db;
+  }
+}
+
+.terminos-link {
+  color: #3880ff !important;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.btn-cambio-modo {
+  --color: #3880ff !important;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border-radius: 12px;
+
+  &:hover {
+    background: #ebf3ff;
+    color: #3171e0 !important;
+    transform: scale(1.02);
+  }
+}
+
+.btn-eye {
+  --color: #9ca3af !important;
+  --background: transparent !important;
+}
+
+@keyframes pulse-azul {
+  0% { box-shadow: 0 0 0 0 rgba(56, 128, 255, 0.4); }
+  70% { box-shadow: 0 0 0 12px rgba(56, 128, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(56, 128, 255, 0); }
+}
+
+@keyframes fadeCard {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.usoapp {
+  color: #3880ff; 
+}

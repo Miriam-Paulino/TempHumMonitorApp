@@ -1,0 +1,46 @@
+/* Estilos para el menú hamburguesa */
+ion-menu {
+    --background: #ffffff; /* Aseguramos fondo blanco en el panel */
+
+    ion-content {
+        --background: #ffffff;
+    }
+
+    /* Estilo para los ítems del menú */
+    ion-item {
+        --background: #ffffff;
+        --color: #1f2937; /* Texto en gris muy oscuro/negro */
+        font-weight: 500;
+        margin-bottom: 4px;
+
+        /* Color de los iconos */
+        ion-icon {
+            color: #3880ff; /* Azul primario para que combine con tu app */
+            font-size: 1.4rem;
+            margin-right: 16px;
+        }
+
+        /* Efecto al seleccionar o hacer clic */
+        &:active {
+            --background: #f0f7ff;
+        }
+    }
+
+    /* Estilo para los labels de las secciones (Panel de Control, Historial, etc) */
+    ion-list-header {
+        color: #6b7280;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        margin-top: 20px;
+    }
+
+    /* Caso especial para Cerrar Sesión */
+    .logout-item {
+        --color: #ef4444; /* Rojo para destacar */
+        ion-icon {
+            color: #ef4444;
+        }
+    }
+}

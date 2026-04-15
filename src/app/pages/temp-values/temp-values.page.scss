@@ -1,0 +1,71 @@
+.stats-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* El contenedor del arco */
+.range-visualizer {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Este fondo crea el efecto de "aro" de color */
+  /* El color irá desde un azul (frio/min) a un rojo (caliente/max) */
+  background: conic-gradient(
+    from 180deg, 
+    #3880ff 0deg, 
+    #3880ff 90deg, 
+    #ef4444 180deg, 
+    #ef4444 270deg,
+    #3880ff 360deg
+  );
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* El círculo blanco interno que "tapa" el centro para hacer el aro */
+.inner-circle {
+  width: 85%;
+  height: 85%;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.05);
+
+  h1 { 
+    font-size: 3.5rem; 
+    margin: 0; 
+    color: #1f2937; 
+    font-weight: 800; 
+  }
+  span.label { 
+    text-transform: uppercase; 
+    font-size: 0.8rem; 
+    color: #6b7280; 
+    letter-spacing: 2px; 
+  }
+}
+
+/* Etiquetas flotantes para Min y Max */
+.marker {
+  position: absolute;
+  background: white;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 0.8rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 3;
+  border: 1px solid #e5e7eb;
+
+  &.min-tag { bottom: -10px; left: 20px; color: #3880ff; }
+  &.max-tag { bottom: -10px; right: 20px; color: #ef4444; }
+}

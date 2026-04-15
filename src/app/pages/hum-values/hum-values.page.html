@@ -1,0 +1,31 @@
+<app-header title="Análisis de Humedad"></app-header>
+
+<ion-content class="ion-padding">
+  <div class="stats-container" *ngIf="values">
+    
+    <div class="range-visualizer animate__animated animate__zoomIn">
+      
+      <div class="marker min-tag">MIN: {{ values.minimo }}%</div>
+      <div class="marker max-tag">MAX: {{ values.maximo }}%</div>
+
+      <div class="inner-circle">
+        <ion-icon name="water"></ion-icon>
+        <span class="label">Promedio</span>
+        <h1>{{ values.promedio | number:'1.1-1' }}%</h1>
+        <ion-note>Humedad Relativa</ion-note>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="ion-text-center ion-padding" *ngIf="values">
+    <p style="color: #6b7280; font-size: 0.9rem;">
+      Variación ambiental detectada de <strong>{{ values.maximo - values.minimo | number:'1.1-1' }}%</strong>
+    </p>
+    
+    <ion-chip [color]="values.promedio > 60 ? 'primary' : 'success'" outline="true">
+      <ion-label>{{ values.promedio > 60 ? 'Ambiente Húmedo' : 'Ambiente Óptimo' }}</ion-label>
+    </ion-chip>
+  </div>
+</ion-content>

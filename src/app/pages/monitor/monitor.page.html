@@ -1,0 +1,44 @@
+<app-header title="Monitoreo en Tiempo Real"></app-header>
+
+<ion-content class="ion-padding">
+  
+  <div class="status-card ion-text-center">
+    <ion-badge [color]="isConnected ? 'success' : 'danger'">
+      {{ isConnected ? 'Conectado a ESP32' : 'Dispositivo Desconectado' }}
+    </ion-badge>
+    <p *ngIf="isConnected" class="ion-no-margin" style="font-size: 0.8rem; color: #6b7280;">
+      Recibiendo datos vía BLE
+    </p>
+  </div>
+
+  <div class="chart-container ion-margin-bottom">
+    <canvas id="realTimeChart"></canvas>
+  </div>
+
+  <ion-grid class="monitor-grid">
+    <ion-row>
+      
+      <ion-col size="6">
+        <div class="range-visualizer-mini temp-ring animate__animated animate__fadeInUp">
+          <div class="inner-circle-mini">
+            <ion-icon name="thermometer" class="temp-icon"></ion-icon>
+            <h2>{{ currentTemp }}°</h2>
+            <small>Temp</small>
+          </div>
+        </div>
+      </ion-col>
+
+      <ion-col size="6">
+        <div class="range-visualizer-mini hum-ring animate__animated animate__fadeInUp">
+          <div class="inner-circle-mini">
+            <ion-icon name="water" class="hum-icon"></ion-icon>
+            <h2>{{ currentHum }}%</h2>
+            <small>Hum</small>
+          </div>
+        </div>
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

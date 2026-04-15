@@ -1,2 +1,14 @@
 // For information on how to create your own theme, please refer to:
 // https://ionicframework.com/docs/theming/
+/* Forzar fondo blanco y texto oscuro incluso en modo oscuro de Android */
+body, 
+.ios body, 
+.md body {
+  --ion-background-color: #ffffff !important;
+  --ion-text-color: #1f2937 !important;
+  --ion-item-background: #ffffff !important;
+}
+
+ion-content {
+  --background: #ffffff !important;
+}
